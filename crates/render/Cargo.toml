@@ -10,4 +10,5 @@ tokio.workspace = true
 tracing.workspace = true
 pulsecut-capture.workspace = true
 serde.workspace = true
+serde_json.workspace = true
 rustface = "0.1.7"

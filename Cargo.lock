@@ -1005,6 +1005,7 @@ dependencies = [
  "pulsecut-core",
  "rustface",
  "serde",
+ "serde_json",
  "tokio",
  "tracing",
 ]
